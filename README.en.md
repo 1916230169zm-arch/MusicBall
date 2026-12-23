@@ -33,6 +33,8 @@ Select a cover to play a clip. Every scene plays the same passage from the built
 
 > If FFmpeg is missing, the Windows app offers a verified 37 MiB download on first launch. You can also put a compatible ffmpeg.exe in the tools folder yourself. Once set up, MusicBall works offline.
 
+> Audio and video transcription also requires the [Microsoft Visual C++ v14 runtime for x64](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170#latest-supported-redistributable-version). Install it from Microsoft if it is missing.
+
 ![MusicBall Studio · English](docs/studio-en.jpg)
 
 ## Build from source

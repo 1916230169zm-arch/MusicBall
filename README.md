@@ -33,6 +33,8 @@
 
 > Windows 版首次运行时，如果缺少 FFmpeg，可点「是」下载约 37 MiB 的工具包。也可手动把兼容的 ffmpeg.exe 放到 tools 文件夹。完成后可以离线使用。
 
+> 音视频转写还需要 [Microsoft Visual C++ v14 运行库（x64）](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170#latest-supported-redistributable-version)。如果电脑缺少该组件，请从微软安装后再转写。
+
 ![MusicBall Studio · 简体中文](docs/studio-zh.jpg)
 
 ## 从源码构建

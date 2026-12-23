@@ -33,6 +33,8 @@
 
 > 初回起動時に FFmpeg が見つからない場合は、確認後に約37 MiB のパッケージをダウンロードできます。互換性のある ffmpeg.exe を tools フォルダーに置くこともできます。準備が終わるとオフラインで使えます。
 
+> 録音や動画からの採譜には [Microsoft Visual C++ v14 ランタイム（x64）](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170#latest-supported-redistributable-version) も必要です。未導入の場合はマイクロソフトからインストールしてください。
+
 ![MusicBall Studio · 日本語](docs/studio-ja.jpg)
 
 ## ソースからビルドする
