@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#080d25">
+  <meta name="description" content="音跃 MusicBall · 试听十种场景，使用 MIDI 和音视频制作小球音乐动画。">
+  <title>音跃 MusicBall</title>
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="gallery.css">
+  <script defer src="gallery.js"></script>
+</head>
+<body>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="play" viewBox="0 0 24 24"><path d="M6 3.8q0-2 1.8-1l13 8.1q1.6 1.1 0 2.2l-13 8.1q-1.8 1-1.8-1Z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="pause" viewBox="0 0 24 24"><path d="M8 5v14m8-14v14" stroke-width="4.6"/></symbol>
+    <symbol id="next" viewBox="0 0 24 24"><path d="M5 5 16 12 5 19Z" fill="currentColor"/><path d="M19 5v14" stroke-width="2.6"/></symbol>
+    <symbol id="sound" viewBox="0 0 24 24"><path d="M2 9h4l6-5v16l-6-5H2Z M16 8a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14"/></symbol>
+    <symbol id="silent" viewBox="0 0 24 24"><path d="M2 9h4l6-5v16l-6-5H2Z M16 9l6 6m0-6-6 6"/></symbol>
+    <symbol id="expand" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></symbol>
+    <symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4" ry="9.5"/><path d="M3 12h18"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></symbol>
+    <symbol id="tune" viewBox="0 0 24 24"><path d="M8 17V6l12-3v11M8 10l12-3"/><ellipse cx="5" cy="17.5" rx="3" ry="2.5"/><ellipse cx="17" cy="14.5" rx="3" ry="2.5"/></symbol>
+  </svg>
+  <div class="ambience" aria-hidden="true">
+    <svg viewBox="0 0 1500 900" preserveAspectRatio="xMidYMid slice">
+      <defs>
+        <linearGradient id="ribbon"><stop stop-color="#ffd4f5"/><stop offset=".4" stop-color="#9895fd"/><stop offset=".7" stop-color="#71e0ff"/><stop offset="1" stop-color="#82c4ff" stop-opacity="0"/></linearGradient>
+        <radialGradient id="crystal" cx="32%" cy="27%" r="75%"><stop stop-color="#fff"/><stop offset=".17" stop-color="#ddedff"/><stop offset=".49" stop-color="#9b85f6"/><stop offset=".77" stop-color="#292669"/><stop offset=".95" stop-color="#76d5ff"/><stop offset="1" stop-color="#fff"/></radialGradient>
+        <g id="star"><path d="M0-11 Q1-1 8 0 Q1 1 0 11 Q-1 1-8 0 Q-1-1 0-11" fill="#eaf4ff"/></g>
+      </defs>
+      <g id="dust"></g>
+      <g class="staff">
+        <path d="M-100 587Q253 1099 597 494T1330 17"/>
+        <path d="M-100 620Q265 1073 590 533T1322 37"/>
+        <path d="M-100 653Q277 1047 583 572T1314 57"/>
+        <path d="M-100 686Q289 1021 576 611T1306 77"/>
+        <path d="M-100 719Q301 995 569 650T1298 97"/>
+      </g>
+      <g fill="url(#crystal)">
+        <circle cx="69" cy="754" r="11"/><circle cx="444" cy="729" r="8"/><circle cx="543" cy="582" r="15"/>
+      </g>
+      <use href="#star" x="450" y="141"/><use href="#star" x="55" y="508"/><use href="#star" x="493" y="647"/>
+    </svg>
+  </div>
+  <header>
+    <div class="brand"><img src="mark.svg" width="43" height="43" alt=""><strong>MusicBall</strong><span data-text="brand">音跃</span></div>
+    <nav>
+      <label class="language">
+        <svg><use href="#globe"/></svg>
+        <select id="language" aria-label="语言 / 言語 / Language">
+          <option value="zh" lang="zh-CN">简体中文</option>
+          <option value="ja" lang="ja">日本語</option>
+          <option value="en" lang="en">English</option>
+        </select>
+      </label>
+      <a class="github" href="https://github.com/1916230169zm-arch/MusicBall" target="_blank" rel="noreferrer">GitHub <svg><use href="#arrow"/></svg></a>
+      <a class="download" href="https://github.com/1916230169zm-arch/MusicBall/releases/latest" target="_blank" rel="noreferrer">
+        <svg><use href="#down"/></svg><span data-text="download">下载音跃</span>
+      </a>
+    </nav>
+  </header>
+  <main>
+    <section class="show" aria-labelledby="title">
+      <div class="note">
+        <div class="position"><span id="format">3D</span><span data-text="gallery">场景试听</span><span id="number"></span></div>
+        <h1 id="title" aria-live="polite">水晶琴诗</h1>
+        <p id="description"></p>
+      </div>
+      <div class="screen">
+        <div class="film">
+          <video id="video" muted playsinline loop preload="metadata" disablepictureinpicture></video>
+          <button type="button" id="overlay"><svg><use href="#play"/></svg></button>
+          <button type="button" id="unmute"><svg><use href="#silent"/></svg><span data-text="listen">开启声音</span></button>
+          <button type="button" id="fullscreen"><svg><use href="#expand"/></svg></button>
+          <p role="alert" id="error" hidden></p>
+        </div>
+      </div>
+      <div class="deck">
+        <div class="tune"><svg><use href="#tune"/></svg><span data-text="tune">星屑八音盒</span><a id="save" download><svg><use href="#down"/></svg> MP4</a></div>
+        <div class="timing">
+          <time id="elapsed">0:00</time>
+          <input type="range" min="0" max="1000" step="1" value="0" id="seek" disabled>
+          <time id="total">0:00</time>
+        </div>
+        <div class="controls">
+          <button type="button" id="previous"><svg><use href="#next"/></svg></button>
+          <button type="button" id="toggle"><svg><use href="#play"/></svg></button>
+          <button type="button" id="forward"><svg><use href="#next"/></svg></button>
+          <button type="button" id="audio"><svg><use href="#silent"/></svg></button>
+          <input type="range" id="volume" min="0" max="100" value="0">
+        </div>
+      </div>
+    </section>
+    <aside aria-labelledby="list-title">
+      <div class="catalog"><h2 data-text="list" id="list-title">全部场景</h2><div class="filters"><button type="button" data-filter="all" data-text="all" aria-pressed="true">全部</button><button type="button" data-filter="3D" aria-pressed="false">3D</button><button type="button" data-filter="2D" aria-pressed="false">2D</button></div></div>
+      <ol id="tracks"></ol>
+    </aside>
+  </main>
+  <footer>
+    <span data-text="about">在 Windows 上把 MIDI、音频或视频做成音乐球动画。</span>
+    <span>Windows x64<span class="dot">·</span>GPL-3.0-only</span>
+  </footer>
+  <noscript>请启用 JavaScript。 / JavaScript を有効にしてください。 / Enable JavaScript to play the demos.</noscript>
+</body>
+</html>

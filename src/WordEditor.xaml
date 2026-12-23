@@ -1,0 +1,36 @@
+<Window x:Class="MusicBall.WordEditor" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+ Title="琴键歌词  ·  音跃" WindowStartupLocation="CenterOwner" Width="530" Height="475" MinHeight="390" MinWidth="464" ResizeMode="CanResize"
+ Background="#F7F9FF" Foreground="#19264A" FontFamily="Segoe UI, Microsoft YaHei UI" FontSize="14" UseLayoutRounding="True">
+ <Window.Resources>
+  <Style TargetType="Button">
+   <Setter Property="Padding" Value="17,9"/><Setter Property="Cursor" Value="Hand"/>
+   <Setter Property="Background" Value="#E6EBFF"/><Setter Property="Foreground" Value="#374ABD"/>
+   <Setter Property="Template"><Setter.Value><ControlTemplate TargetType="Button">
+    <Border CornerRadius="9" Padding="{TemplateBinding Padding}" Background="{TemplateBinding Background}">
+     <ContentPresenter HorizontalAlignment="Center"/>
+    </Border>
+    <ControlTemplate.Triggers><Trigger Property="IsMouseOver" Value="True"><Setter Property="Opacity" Value=".72"/></Trigger></ControlTemplate.Triggers>
+   </ControlTemplate></Setter.Value></Setter>
+  </Style>
+ </Window.Resources>
+ <Grid Margin="25,21,25,23">
+  <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/><RowDefinition Height="*"/><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
+  <DockPanel>
+   <Button x:Name="ImportWords" DockPanel.Dock="Right" Content="导入 LRC / TXT" Click="LoadWords"/>
+   <TextBlock Text="琴键歌词" FontSize="20" FontWeight="SemiBold" VerticalAlignment="Center"/>
+  </DockPanel>
+  <TextBlock Grid.Row="1" Margin="0,12,0,14" TextWrapping="Wrap" LineHeight="23" Foreground="#596685" Text="粘贴文字后，中文按字、英文按词从第一击排起。导入带时间的 LRC 可以指定每行的开始时间。"/>
+  <Border Grid.Row="2" BorderBrush="#CED8F3" Background="White" BorderThickness="1" CornerRadius="12" Padding="11,9,6,9">
+   <Grid>
+    <TextBlock x:Name="Prompt" Foreground="#8A96AF" Margin="2,3" Text="输入歌词，或随琴键出现的短句…"/>
+    <TextBox x:Name="Body" AcceptsReturn="True" TextWrapping="Wrap" MaxLength="200000" VerticalScrollBarVisibility="Auto" Background="Transparent" BorderThickness="0" FontSize="16" TextChanged="Changed" SpellCheck.IsEnabled="False"/>
+   </Grid>
+  </Border>
+  <TextBlock Grid.Row="3" x:Name="Stats" Margin="0,9,0,19" FontSize="13" TextWrapping="Wrap" Foreground="#687591"/>
+  <DockPanel Grid.Row="4">
+   <Button DockPanel.Dock="Left" Content="清空" Background="Transparent" Padding="3,9" Click="ClearWords"/>
+   <Button DockPanel.Dock="Right" x:Name="ApplyWords" Content="应用歌词" Background="#4558DF" Foreground="White" Margin="10,0,0,0" Click="Apply"/>
+   <Button HorizontalAlignment="Right" Content="取消" IsCancel="True"/>
+  </DockPanel>
+ </Grid>
+</Window>
