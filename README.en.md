@@ -1,4 +1,4 @@
-<p align="center"><a href="README.md">简体中文</a>　·　<a href="README.ja.md">日本語</a>　·　<strong>English</strong></p>
+<p align="center"><strong>English</strong>　·　<a href="README.zh-CN.md">简体中文</a>　·　<a href="README.ja.md">日本語</a></p>
 
 [![音跃 · MusicBall](docs/banner.svg)](https://1916230169zm-arch.github.io/MusicBall/?lang=en#glass)
 
@@ -26,7 +26,7 @@ Select a cover to play a clip. Every scene plays the same passage from the built
 
 ## Make your first video
 
-1. Extract the Windows archive and open `音跃音乐球.exe`. Choose English from the language menu. Press Space to hear the built-in song.
+1. Extract the Windows archive and open `音跃音乐球.exe`. The studio opens in English by default and remembers your language choice. Press Space to hear the built-in song.
 2. Drop a score on **Import MIDI** to preserve pitch, timing and velocity. Drop a recording or video on **Audio / Video** to transcribe it. Vocals, reverb and overlapping instruments can cause missed or extra notes.
 3. Pick a scene. Drag a picture or video onto the background control to change the visuals without changing the music. All scenes except Piano Rain and Moonlit Chimes also accept a custom still or animated ball image.
 4. Split and join clips or insert a phrase on the timeline. Save your score as MIDI, then export the selected scene at 720p or 1080p, 30 or 60 fps. Piano Rain is landscape. All other scenes are portrait.

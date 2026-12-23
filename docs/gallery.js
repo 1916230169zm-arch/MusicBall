@@ -67,7 +67,7 @@ const supported = ["zh", "ja", "en"];
 const params = new URLSearchParams(location.search);
 let savedLanguage;
 try { savedLanguage = localStorage.getItem("musicball.lang"); } catch {}
-let lang = [params.get("lang"), savedLanguage, navigator.language.split("-")[0], "en"]
+let lang = [params.get("lang"), savedLanguage, "en"]
   .find(value => supported.includes(value));
 const chosen = group => group[supported.indexOf(lang)];
 const tr = key => chosen(translations[key]);

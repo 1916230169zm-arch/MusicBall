@@ -1,56 +1,56 @@
-<p align="center"><strong>简体中文</strong>　·　<a href="README.ja.md">日本語</a>　·　<a href="README.en.md">English</a></p>
+<p align="center"><strong>English</strong>　·　<a href="README.zh-CN.md">简体中文</a>　·　<a href="README.ja.md">日本語</a></p>
 
-[![音跃 · MusicBall](docs/banner.svg)](https://1916230169zm-arch.github.io/MusicBall/?lang=zh#glass)
+[![音跃 · MusicBall](docs/banner.svg)](https://1916230169zm-arch.github.io/MusicBall/?lang=en#glass)
 
-<p align="center"><strong><a href="https://1916230169zm-arch.github.io/MusicBall/?lang=zh#glass">▶ 打开场景播放器</a>　　 <a href="https://github.com/1916230169zm-arch/MusicBall/releases/latest">下载 Windows 版</a></strong></p>
+<p align="center"><strong><a href="https://1916230169zm-arch.github.io/MusicBall/?lang=en#glass">▶ Play the demos</a>　　 <a href="https://github.com/1916230169zm-arch/MusicBall/releases/latest">Download for Windows</a></strong></p>
 
-把一段旋律变成小球演奏的短片。拖入 MIDI，或从录音和视频里提取音符，选好场景就能在电脑上试听、剪辑并导出 MP4。
+Turn a melody into a short film. Drop a MIDI file, recording or video into MusicBall and watch glass marbles play the notes. Preview, edit and export locally on Windows.
 
-## 十种场景，同一首练习曲
+## One melody, ten scenes
 
-点击封面播放。所有演示使用内置原创曲《星屑八音盒》的同一段旋律，每段约 12 秒，60 帧/秒。可在播放器里打开声音、切换场景或下载单条视频。
+Select a cover to play a clip. Every scene plays the same passage from the built-in étude *Stardust Music Box*, about 12 seconds at 60 fps. Turn on sound in the player, switch scenes or download an individual MP4.
 
-| [▶ 水晶琴诗](https://1916230169zm-arch.github.io/MusicBall/?lang=zh#glass) | [▶ 霓虹夜曲](https://1916230169zm-arch.github.io/MusicBall/?lang=zh#neon) | [▶ 机械双奏](https://1916230169zm-arch.github.io/MusicBall/?lang=zh#duet) | [▶ 月下风铃](https://1916230169zm-arch.github.io/MusicBall/?lang=zh#chimes) |
+| [▶ Crystal Verse](https://1916230169zm-arch.github.io/MusicBall/?lang=en#glass) | [▶ Neon Nocturne](https://1916230169zm-arch.github.io/MusicBall/?lang=en#neon) | [▶ Mechanical Duet](https://1916230169zm-arch.github.io/MusicBall/?lang=en#duet) | [▶ Moonlit Chimes](https://1916230169zm-arch.github.io/MusicBall/?lang=en#chimes) |
 |:---:|:---:|:---:|:---:|
-| [![水晶琴诗](docs/media/glass.jpg)](https://1916230169zm-arch.github.io/MusicBall/?lang=zh#glass) | [![霓虹夜曲](docs/media/neon.jpg)](https://1916230169zm-arch.github.io/MusicBall/?lang=zh#neon) | [![机械双奏](docs/media/duet.jpg)](https://1916230169zm-arch.github.io/MusicBall/?lang=zh#duet) | [![月下风铃](docs/media/chimes.jpg)](https://1916230169zm-arch.github.io/MusicBall/?lang=zh#chimes) |
+| [![Crystal Verse](docs/media/glass.jpg)](https://1916230169zm-arch.github.io/MusicBall/?lang=en#glass) | [![Neon Nocturne](docs/media/neon.jpg)](https://1916230169zm-arch.github.io/MusicBall/?lang=en#neon) | [![Mechanical Duet](docs/media/duet.jpg)](https://1916230169zm-arch.github.io/MusicBall/?lang=en#duet) | [![Moonlit Chimes](docs/media/chimes.jpg)](https://1916230169zm-arch.github.io/MusicBall/?lang=en#chimes) |
 | [MP4](docs/media/glass.mp4) | [MP4](docs/media/neon.mp4) | [MP4](docs/media/duet.mp4) | [MP4](docs/media/chimes.mp4) |
 
-[![Piano Rain](docs/media/piano.jpg)](https://1916230169zm-arch.github.io/MusicBall/?lang=zh#piano)
+[![Piano Rain](docs/media/piano.jpg)](https://1916230169zm-arch.github.io/MusicBall/?lang=en#piano)
 
-**[▶ 钢琴雨](https://1916230169zm-arch.github.io/MusicBall/?lang=zh#piano)** · [MP4](docs/media/piano.mp4)　横屏演奏，88 个琴键按音高接住彩球。可选正面、斜侧、俯瞰或自动运镜。
+**[▶ Piano Rain](https://1916230169zm-arch.github.io/MusicBall/?lang=en#piano)** · [MP4](docs/media/piano.mp4)　An 88-key piano in landscape. Each ball lands on the key for its pitch. Pick a fixed front, angled or overhead view, or let the camera follow the music.
 
-| [▶ 星环共振](https://1916230169zm-arch.github.io/MusicBall/?lang=zh#orbit) | [▶ 星夜彩虹](https://1916230169zm-arch.github.io/MusicBall/?lang=zh#starry) | [▶ 冰川极光](https://1916230169zm-arch.github.io/MusicBall/?lang=zh#glacier) | [▶ 落日蜜桃](https://1916230169zm-arch.github.io/MusicBall/?lang=zh#sunset) | [▶ 星芒](https://1916230169zm-arch.github.io/MusicBall/?lang=zh#starlight) |
+| [▶ Orbital Echo](https://1916230169zm-arch.github.io/MusicBall/?lang=en#orbit) | [▶ Starry Rainbow](https://1916230169zm-arch.github.io/MusicBall/?lang=en#starry) | [▶ Glacier Aurora](https://1916230169zm-arch.github.io/MusicBall/?lang=en#glacier) | [▶ Peach Sunset](https://1916230169zm-arch.github.io/MusicBall/?lang=en#sunset) | [▶ Star Trails](https://1916230169zm-arch.github.io/MusicBall/?lang=en#starlight) |
 |:---:|:---:|:---:|:---:|:---:|
-| [![星环共振](docs/media/orbit.jpg)](https://1916230169zm-arch.github.io/MusicBall/?lang=zh#orbit) | [![星夜彩虹](docs/media/starry.jpg)](https://1916230169zm-arch.github.io/MusicBall/?lang=zh#starry) | [![冰川极光](docs/media/glacier.jpg)](https://1916230169zm-arch.github.io/MusicBall/?lang=zh#glacier) | [![落日蜜桃](docs/media/sunset.jpg)](https://1916230169zm-arch.github.io/MusicBall/?lang=zh#sunset) | [![星芒](docs/media/starlight.jpg)](https://1916230169zm-arch.github.io/MusicBall/?lang=zh#starlight) |
+| [![Orbital Echo](docs/media/orbit.jpg)](https://1916230169zm-arch.github.io/MusicBall/?lang=en#orbit) | [![Starry Rainbow](docs/media/starry.jpg)](https://1916230169zm-arch.github.io/MusicBall/?lang=en#starry) | [![Glacier Aurora](docs/media/glacier.jpg)](https://1916230169zm-arch.github.io/MusicBall/?lang=en#glacier) | [![Peach Sunset](docs/media/sunset.jpg)](https://1916230169zm-arch.github.io/MusicBall/?lang=en#sunset) | [![Star Trails](docs/media/starlight.jpg)](https://1916230169zm-arch.github.io/MusicBall/?lang=en#starlight) |
 | [MP4](docs/media/orbit.mp4) | [MP4](docs/media/starry.mp4) | [MP4](docs/media/glacier.mp4) | [MP4](docs/media/sunset.mp4) | [MP4](docs/media/starlight.mp4) |
 
-## 做出第一条视频
+## Make your first video
 
-1. 解压 Windows 版，双击 `音跃音乐球.exe`。按空格试听内置曲，在主界面的语言菜单切换简体中文、日本語或 English。
-2. 把乐谱拖入「MIDI 直读」，保留原谱的音高、力度和时间。录音或视频拖入「音视频识别」。人声、混响和多件乐器可能影响转写准确度。
-3. 选一个场景。想用自己的背景时，将图片或视频拖到「背景墙」，它不会替换音乐。除钢琴雨和月下风铃外，其他场景都支持图片或动图球面。
-4. 需要重排音乐时，在时间线中分割、拼接、插入乐句，完成后保存 MIDI。每条成片沿用一个场景，支持 720P 或 1080P、30 或 60 帧/秒。钢琴雨横屏，其余场景竖屏。
+1. Extract the Windows archive and open `音跃音乐球.exe`. The studio opens in English by default and remembers your language choice. Press Space to hear the built-in song.
+2. Drop a score on **Import MIDI** to preserve pitch, timing and velocity. Drop a recording or video on **Audio / Video** to transcribe it. Vocals, reverb and overlapping instruments can cause missed or extra notes.
+3. Pick a scene. Drag a picture or video onto the background control to change the visuals without changing the music. All scenes except Piano Rain and Moonlit Chimes also accept a custom still or animated ball image.
+4. Split and join clips or insert a phrase on the timeline. Save your score as MIDI, then export the selected scene at 720p or 1080p, 30 or 60 fps. Piano Rain is landscape. All other scenes are portrait.
 
-> Windows 版首次运行时，如果缺少 FFmpeg，可点「是」下载约 37 MiB 的工具包。也可手动把兼容的 ffmpeg.exe 放到 tools 文件夹。完成后可以离线使用。
+> If FFmpeg is missing, the Windows app offers a verified 37 MiB download on first launch. You can also put a compatible ffmpeg.exe in the tools folder yourself. Once set up, MusicBall works offline.
 
-> 音视频转写还需要 [Microsoft Visual C++ v14 运行库（x64）](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170#latest-supported-redistributable-version)。如果电脑缺少该组件，请从微软安装后再转写。
+> Audio and video transcription also requires the [Microsoft Visual C++ v14 runtime for x64](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170#latest-supported-redistributable-version). Install it from Microsoft if it is missing.
 
-![MusicBall Studio · 简体中文](docs/studio-zh.jpg)
+![MusicBall Studio · English](docs/studio-en.jpg)
 
-## 从源码构建
+## Build from source
 
-需要 Windows x64、[.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0)、Visual Studio 2022 或更新版本的 C++ 桌面开发工具和 Windows SDK（含 `fxc.exe`）。3D 使用 Direct3D 11，硬件不可用时尝试 WARP。首次还原依赖需要 NuGet 或本地缓存。
+Use Windows x64, the [.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0), Visual Studio 2022 or newer with Desktop development with C++, and the Windows SDK including `fxc.exe`. The 3D renderer uses Direct3D 11 with WARP fallback. The first restore needs NuGet access or a populated cache.
 
-源码不含 FFmpeg 可执行文件。将支持 libx264、AAC 以及 `scale` 滤镜 `reset_sar` 参数的 [FFmpeg](https://ffmpeg.org/download.html) 放到 `tools/ffmpeg.exe` 或 PATH，也可以传入 `-FFmpegPath`。已测试 FFmpeg 9.0.2。在仓库根目录运行。
+The source tree excludes the FFmpeg executable. Place a Windows build of [FFmpeg](https://ffmpeg.org/download.html) with libx264, AAC and `scale` support for `reset_sar` in `tools/ffmpeg.exe`, use PATH or pass `-FFmpegPath`. Tested with FFmpeg 9.0.2. Run these commands from the repository root.
 
 ```powershell
 .\build.ps1
 .\test.ps1
 ```
 
-`dist` 包含程序和 `tools` 运行目录，移动时请一起复制。测试脚本用内置乐谱验证十个场景以及视频背景、球面和乐句插入，样片保存在 `test-output`。
+Keep the executable and `tools` together when moving the contents of `dist`. The smoke test renders all ten scenes plus a custom video background, ball image and phrase insertion. See `test-output` for the results.
 
-### 命令行示例
+### Command-line example
 
 ```powershell
 & ".\dist\音跃音乐球.exe" --midi --demo "demo.mid" --mode full | Out-Host
@@ -58,8 +58,8 @@
 & ".\dist\音跃音乐球.exe" --render "demo.mid" "piano.mp4" --stage piano --camera front --rain cascade --width 1080 --fps 60 | Out-Host
 ```
 
-[完整使用说明与参数表（中文）](docs/guide.txt)
+[Full guide and command reference in Chinese](docs/guide.txt)
 
-## 开源许可
+## License
 
-本项目自有代码采用 [GNU GPL 第 3 版](LICENSE)（`GPL-3.0-only`）。模型与依赖保留原有许可，见[第三方说明](THIRD_PARTY.md)。
+Original code is available under the [GNU GPL version 3](LICENSE) (`GPL-3.0-only`). Models and dependencies retain their own licenses. See [third-party notices](THIRD_PARTY.md).

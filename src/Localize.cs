@@ -22,10 +22,13 @@ internal static class Localize
         try
         {
             if (File.Exists(FileName))
-                return Math.Max(0, Array.IndexOf(Languages, File.ReadAllText(FileName).Trim()));
+            {
+                var saved = Array.IndexOf(Languages, File.ReadAllText(FileName).Trim());
+                if (saved >= 0) return saved;
+            }
         }
         catch (Exception ex) when (ex is IOException or UnauthorizedAccessException) { }
-        return 0;
+        return Array.IndexOf(Languages, "en");
     }
 
     internal static void Select(int index)

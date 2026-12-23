@@ -16,9 +16,9 @@ public partial class Studio
         var tools = Path.Combine(AppContext.BaseDirectory, "tools");
         if (File.Exists(Path.Combine(tools, "ffmpeg.exe"))) return;
         const string ask = """
+            Download and verify FFmpeg from PyPI for media import and export?
             音视频导入和导出需要 FFmpeg。现在从 PyPI 下载并校验吗？
             音声・動画の入出力用に FFmpeg を PyPI からダウンロードしますか？
-            Download and verify FFmpeg from PyPI for media import and export?
 
             imageio-ffmpeg 0.8.2 · 37 MiB · tools\ffmpeg.exe
             """;
@@ -33,9 +33,9 @@ public partial class Studio
         catch (Exception ex)
         {
             if (!closeRequested) Inform("""
+                Download failed. Copy ffmpeg.exe to the tools folder manually.
                 下载失败。请手动将 FFmpeg 放入 tools 文件夹。
                 ダウンロードできません。手動で tools フォルダーに配置してください。
-                Download failed. Copy ffmpeg.exe to the tools folder manually.
                 """ + "\n\n" + ex.Message);
         }
         finally { EndJob(); }
